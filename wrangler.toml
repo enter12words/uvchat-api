@@ -1,0 +1,21 @@
+name = "uvchat-api"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+SHARED_PASSWORD = "enter12words"
+JWT_SECRET = "uvchat-secret-change-if-needed-2026"
+ALLOWED_ORIGIN = "https://uvchat.pages.dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "uvchat-db"
+database_id = "fef6f21b-87fd-49ba-83ab-0ce171a86bf1"
+
+[[durable_objects.bindings]]
+name = "CHAT_HUB"
+class_name = "ChatHub"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatHub"]
